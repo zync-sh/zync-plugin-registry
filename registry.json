@@ -2,13 +2,13 @@
   "signatures": [
     {
       "keyId": "sha256:53402fb200b7a4b29349ec1c2381c56d6c0146f93958b916a4db3f25c42bee06",
-      "signature": "jUc+mqsFOcwdTtg4uKH97o+NstWohWnpqBWtXwqRAEv7jf+DRzp/FfLzzSorXfpC0zQMpiCVn+NLKnutdFM9CA=="
+      "signature": "tncoqMUe3s2gPcqQ5Q8lDwilw9O9E3FxhGqloJPG5e420pnVG7nWsMsikyGoZJs0l2gdSQAgCy0fvSXEJe5nBA=="
     }
   ],
   "signed": {
     "_type": "zync.plugin-registry",
-    "expiresAtMs": 1796763825434,
-    "issuedAtMs": 1796159025434,
+    "expiresAtMs": 1796868943356,
+    "issuedAtMs": 1796264143356,
     "plugins": [
       {
         "channel": "stable",
@@ -87,6 +87,6 @@
       }
     ],
     "revocations": [],
-    "version": 72
+    "version": 73
   }
 }
